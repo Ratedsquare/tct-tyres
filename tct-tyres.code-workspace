@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../tct-services"
+		},
+		{
+			"path": "../tct-valeting"
+		}
+	]
+}
